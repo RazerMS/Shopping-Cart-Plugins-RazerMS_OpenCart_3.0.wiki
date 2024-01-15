@@ -1,6 +1,6 @@
 # Installation
 
-1. Download from [opencart3.0_seamless.zip](https://github.com/RazerMS/OpenCart3.0_Plugin/blob/master/opencart3.0_seamless.zip) or clone this repository. Copy all the file and paste it at your opencart root directory.  
+1. Download from [opencart3.0.9_seamless.zip](https://github.com/RazerMS/Shopping-Cart-Plugins-RazerMS_OpenCart_3.0/files/13936250/opencart3.0.9_seamless.zip) or clone this repository. Copy all the file and paste it at your opencart root directory.  
 `<OpenCart_DIR>/admin/*`  
 `<OpenCart_DIR>/catalog/*`
 
