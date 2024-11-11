@@ -1,6 +1,6 @@
 # Installation
 
-1. Download from [opencart3.1.0_seamless.zip](https://github.com/user-attachments/files/17699025/opencart3.1.0_seamless.zip) or clone this repository. Copy all the file and paste it at your opencart root directory.  
+1. Download from [opencart3.1.0_seamless.zip](https://github.com/user-attachments/files/17699526/opencart3.1.0_seamless.1.zip) or clone this repository. Copy all the file and paste it at your opencart root directory.  
 `<OpenCart_DIR>/admin/*`  
 `<OpenCart_DIR>/catalog/*`
 
